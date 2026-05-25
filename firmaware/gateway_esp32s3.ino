@@ -35,7 +35,7 @@
 
 // ── Credenciales WiFi ────────────────────────────────
 const char* ssid     = "LIZBETH_CASA 2.4";
-const char* password = "@siul1307982026";
+const char* password = "";
 
 // ── Broker MQTT ──────────────────────────────────────
 const char* mqtt_server = "68.211.177.185";
